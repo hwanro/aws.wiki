@@ -32,8 +32,10 @@
 
 ![php로 인덱스 만들기](https://user-images.githubusercontent.com/130054865/236192881-dca2a6d6-913a-4d06-b6d3-afd0c4a338ae.PNG)
 
-![indexhtml내용](https://user-images.githubusercontent.com/130054865/236192892-04e2abd0-0ece-43c0-b1b5-b0577ca25ca0.PNG)
 
-![indexphp홈페이지](https://user-images.githubusercontent.com/130054865/236192901-2289a33c-6580-468f-803d-ec96429178ee.PNG)
+![indexphp내용](https://user-images.githubusercontent.com/130054865/236193288-bcfdf5a2-5229-4506-8a7b-674cf7d48565.PNG)
 
-![index만들기](https://user-images.githubusercontent.com/130054865/236193042-0e0b5782-7f1c-4032-bf31-7a3dca2ec62b.PNG)
+
+![indexphp홈페이지](https://user-images.githubusercontent.com/130054865/236193320-9724beef-7b8d-4487-a2b8-2dbc772f52d5.PNG)
+
+다음과 같이 php함수가 출력되는 것을 확인할 수 있다.
