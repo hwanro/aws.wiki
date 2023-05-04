@@ -19,9 +19,10 @@
 우분투 서버에 아파치와 php를 다운로드한 후에 index.html의 내용을 바꿔보면
 
 
-![index만들기](https://user-im
+![index만들기](https://user-images.githubusercontent.com/130054865/236193042-0e0b5782-7f1c-4032-bf31-7a3dca2ec62b.PNG)
+
 ![indexhtml내용](https://user-images.githubusercontent.com/130054865/236192678-faf09eda-9831-47b5-9c33-c88e51ceccdd.PNG)
-ages.githubusercontent.com/130054865/236192652-a28318ec-299b-4d8b-b8e4-107ad6c7a1d3.PNG)
+
 ![만든 인덱스](https://user-images.githubusercontent.com/130054865/236192730-3d46aada-5525-4dd3-8ec3-e4aef2e54a34.PNG)
 
 다음과 같이 hello, world라고 나오는 부분을 확인할 수 있다.
@@ -30,5 +31,9 @@ ages.githubusercontent.com/130054865/236192652-a28318ec-299b-4d8b-b8e4-107ad6c7a
 
 
 ![php로 인덱스 만들기](https://user-images.githubusercontent.com/130054865/236192881-dca2a6d6-913a-4d06-b6d3-afd0c4a338ae.PNG)
+
 ![indexhtml내용](https://user-images.githubusercontent.com/130054865/236192892-04e2abd0-0ece-43c0-b1b5-b0577ca25ca0.PNG)
+
 ![indexphp홈페이지](https://user-images.githubusercontent.com/130054865/236192901-2289a33c-6580-468f-803d-ec96429178ee.PNG)
+
+![index만들기](https://user-images.githubusercontent.com/130054865/236193042-0e0b5782-7f1c-4032-bf31-7a3dca2ec62b.PNG)
