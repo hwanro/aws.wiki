@@ -20,6 +20,6 @@
 
 ![5](https://github.com/hwanro/aws/assets/130054865/6233ac9e-5ffe-490d-b50d-3080bb56a963)
 
-![6](https://github.com/hwanro/aws/assets/130054865/1c506728-cd1c-4188-8138-0a49d75b1f79)
+
 
 
